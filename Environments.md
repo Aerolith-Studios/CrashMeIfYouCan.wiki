@@ -12,6 +12,7 @@ _Hazards_
 * Rock
 * Small tree
 
+
 **Desert**
 
 _Track_
@@ -24,6 +25,7 @@ _Hazards_
 * Sign
 * Ruined car
 * Concrete barrier
+
 
 **Tarmac (Road)**
 
@@ -38,6 +40,7 @@ _Hazards_
 * Ruined car
 * Concrete barrier
 
+
 **Metal (Inside a Sci-Fi Spaceship)**
 
 _Track_
@@ -48,6 +51,7 @@ _Hazards_
 * Metal crate/box
 * Metal wall
 * Metal bollard
+
 
 **Glass**
 
