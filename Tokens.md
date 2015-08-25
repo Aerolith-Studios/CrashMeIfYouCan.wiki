@@ -38,3 +38,17 @@
 * Icon: Keyboard with inverted keys
 * Effect: inverts player 1
 * Sound: music plays backwards during effect
+
+
+**Immortality**
+
+* Icon: Star?
+* Effect: makes player one immortal player 1
+* Sound: Nyan Cat music
+
+
+**Power Loss**
+
+* Icon: -
+* Effect: removes a random power from player 2
+* Sound: Suck it!
