@@ -1,9 +1,11 @@
 **Dirt (Forest Floor)**
+
 _Track_
 * Dirt
 * Sticks
 * Bark
 * Leaves
+
 _Hazards_
 * Tree stump
 * Log
@@ -11,10 +13,12 @@ _Hazards_
 * Small tree
 
 **Desert**
+
 _Track_
 * Tarmac
 * Road lines (broken/unbroken)
 * Dirt layer?
+
 _Hazards_
 * Barrel
 * Sign
@@ -22,10 +26,12 @@ _Hazards_
 * Concrete barrier
 
 **Tarmac (Road)**
+
 _Track_
 * Tarmac
 * Road lines (broken/unbroken)
 * Dirt layer?
+
 _Hazards_
 * Barrel
 * Sign
@@ -33,18 +39,22 @@ _Hazards_
 * Concrete barrier
 
 **Metal (Inside a Sci-Fi Spaceship)**
+
 _Track_
 * Metal
 * Lights
+
 _Hazards_
 * Metal crate/box
 * Metal wall
 * Metal bollard
 
 **Glass**
+
 _Track_
 * Glass
 * Lights
+
 _Hazards_
 * Glass crate/box
 * Glass wall
