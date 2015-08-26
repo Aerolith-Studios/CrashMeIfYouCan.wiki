@@ -1,3 +1,4 @@
 Welcome to the CrashMeIfYouCan wiki!
 
-Topics
+Pages are listed on the right -->
+
