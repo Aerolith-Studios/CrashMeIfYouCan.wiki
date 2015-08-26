@@ -1,1 +1,1 @@
-![Controls](https://github.com/Aerolith-Studios/CrashMeIfYouCan/raw/master/Wiki%20Media/controls.jpg)
+![Controls](https://github.com/Aerolith-Studios/CrashMeIfYouCan/raw/master/Wiki%20Media/controls.png)
